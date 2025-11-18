@@ -8,8 +8,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "setup": "node scripts/setup.js",
     "db:migrate": "node lib/db/migrate.js",
     "db:seed": "node lib/db/seeders/index.js",
+    "db:reset": "FORCE_SYNC=true node lib/db/migrate.js && node lib/db/seeders/index.js",
     "test": "jest",
     "test:watch": "jest --watch",
     "type-check": "tsc --noEmit"
